@@ -1,0 +1,13 @@
+:root{--fg:#222;--sub:#666;--line:#e5e5e5;--accent:#b8860b}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;color:var(--fg);background:#fff;line-height:1.8}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+header nav{max-width:720px;margin:0 auto;padding:16px 20px;display:flex;gap:20px;border-bottom:1px solid var(--line);font-size:14px}
+a{color:var(--accent)}
+h1{font-size:26px;margin:0 0 8px}
+h2{font-size:18px;margin:36px 0 8px;padding-top:8px;border-top:1px solid var(--line)}
+p.meta{color:var(--sub);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+th{background:#fafafa}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:24px}
